@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        
+            font-family: Arial;
+            background: #d2ecf2;
+            padding: 30px;
+        }
+
+        header {
+            background: rgba(199, 135, 228, 0.6);
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+.section {
+            background: rgba(245, 228, 253, 0.85);
+            margin: 30px auto;
+            padding: 20px;
+            width: 85%;
+            border-radius: 10px;
+        }
+
+        .container {
+        width: 420px;
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0px 0px 10px #88a;
+    }
+    h2 {
+        text-align: center;
+        color: #004a8f;
+    }
+    label {
+        font-weight: bold;
+    }
+    input, textarea {
+        width: 100%;
+        padding: 8px;
+        margin: 5px 0 15px;
+        border-radius: 5px;
+        border: 1px solid #aaa;
+    }
+    .gender-box, .hobbies-box, .branch-box {
+        margin-bottom: 15px;
+    }
+    button {
+        width: 100%;
+        padding: 10px;
+        background: #007bff;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+    }
+</style><section id="contact">
+    <center><h2>Contact Us</h2></center>
+
+    
+    <Form onsubmit="return validateForm()" method="post">
+</head>
+<body>
+    <script src="script.js"></script>
+    <div>
+<img src="C:\Users\LAB103\Downloads\login-bg.svg">
+</div>
+
+
+<h1>Contact </h1>
+
+
+  
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Registration Form</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #eef6ff;
+        display: flex;
+        justify-content: center;
+        padding: 20px;
+    }
+    .container {
+        width: 420px;
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0px 0px 10px #88a;
+    }
+    h2 {
+        text-align: center;
+        color: #004a8f;
+    }
+    label {
+        font-weight: bold;
+    }
+    input, textarea {
+        width: 100%;
+        padding: 8px;
+        margin: 5px 0 15px;
+        border-radius: 5px;
+        border: 1px solid #aaa;
+    }
+   
+    }
+    button {
+        width: 100%;
+        padding: 10px;
+        background: #007bff;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+    }
+
+
+    .section {
+            background: rgba(245, 228, 253, 0.85);
+            margin: 30px auto;
+            padding: 20px;
+            width: 85%;
+            border-radius: 10px;
+        }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+   
+
+    <form id="regForm" onsubmit="return validateForm()">
+
+        <label>First Name:</label>
+        <input type="text" id="fname">
+
+        <label>Last Name:</label>
+        <input type="text" id="lname">
+
+        <label>Address:</label>
+        <textarea id="address" rows="3"></textarea>
+
+        <label>Email Address:</label>
+        <input type="email" id="email">
+
+        
+
+        <label>Mobile Number:</label>
+        <input type="number" id="mobile">
+
+        
+        
+
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+<script>
+function validateForm() {
+    let fname = document.getElementById("fname").value;
+    let lname = document.getElementById("lname").value;
+    let email = document.getElementById("email").value;
+    let pass = document.getElementById("password").value;
+    let mobile = document.getElementById("mobile").value;
+
+    if (fname === "" || lname === "") {
+        alert("Name fields cannot be empty");
+        return false;
+    }
+
+    if (email === "") {
+        alert("Enter a valid email");
+        return false;
+    }
+
+    
+
+    if (mobile.length !== 10) {
+        alert("Enter a valid 10-digit mobile number");
+        return false;
+    }
+
+   
+
+       alert("Form Submitted Successfully!");
+    return true;
+}
+</script>
+
+</body>
+</html>
